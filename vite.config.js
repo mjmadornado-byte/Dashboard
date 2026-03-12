@@ -11,7 +11,8 @@ export default defineConfig({
     }),
   ],
   // Needed so assets load correctly on GitHub Pages
-  base: '/Dasghbaord/',
+  // base should match the GitHub Pages repo name (case-sensitive)
+  base: '/Dashboard/',
   // Output static files into /docs for GitHub Pages
   build: {
     outDir: 'docs',
